@@ -7,7 +7,7 @@ using namespace std;
 
 double func5(double x, double y)
 {
-    double b; // Локальный объект
+    double b; // Р›РѕРєР°Р»СЊРЅС‹Р№ РѕР±СЉРµРєС‚
     b = cbrt((x + y) / (0.2 * x)) * sin(pow(tan(x), 2));
-    return b; // Возврат b в вызывающую функцию
+    return b; // Р’РѕР·РІСЂР°С‚ b РІ РІС‹Р·С‹РІР°СЋС‰СѓСЋ С„СѓРЅРєС†РёСЋ
 }
